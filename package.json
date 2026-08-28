@@ -1,0 +1,12 @@
+{
+  "name": "render-node-app",
+  "version": "1.0.0",
+  "description": "Node.js WebSocket service for Render.com",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
